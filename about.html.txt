@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><script src="config.js"></script><script src="app.js"></script></head>
+<body><header></header>
+<div class="page-h"><h1>حكايتنا</h1><p>إزاي بدأت لمسة</p></div><main><div class="about-grid"><div class="rv"><h2>بدأت بشمعة واحدة</h2><p>بدأت لمسة من هواية صب الشموع في المطبخ. كنت بعمل شموع لصحابي وأهلي، وكل ما حد يشمّها يسألني أجيبها منين.</p><p>قررت أعمل متجر صغير أشارك فيه الريحة اللي بتفرّحني. كل شمعة بتتصب باليد من شمع صويا طبيعي وفتيلة قطن وزيوت عطرية مختارة.</p><p>هدفنا إن البيت يبقى أدفى بلمسة بسيطة.</p></div><div class="art-box rv" id="ab"></div></div>
+<section><div class="sec-h rv"><small>قيمنا</small><h2>إيه اللي بيميزنا</h2></div><div class="values"><div class="val rv"><b>١٠٠٪</b><h3>صويا طبيعي</h3><p>من غير شمع بترول</p></div><div class="val rv"><b>باليد</b><h3>صنع بحب</h3><p>كل شمعة بتتصب لوحدها</p></div><div class="val rv"><b>٥٠ س</b><h3>بتدوم</h3><p>اشتعال هادي وطويل</p></div><div class="val rv"><b>هدية</b><h3>جاهزة للإهداء</h3><p>تغليف وكارت بكلمتك</p></div></div></section></main>
+<footer></footer>
+<script>layout('about.html');document.getElementById('ab').innerHTML=candleSVG(PRODUCTS[6])+candleSVG(PRODUCTS[8])+candleSVG(PRODUCTS[3]);reveal()</script></body></html>

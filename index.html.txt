@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><script src="config.js"></script><script src="app.js"></script></head>
+<body><header></header>
+<section class="hero"><div class="wrap"><div><small class="tag">شموع صويا هاند ميد</small><h1>ريحة تدفّي <em>بيتك</em><br>ولمسة تفرّحك</h1><p>شموع بتتصب باليد من شمع صويا طبيعي، بروائح مختارة بعناية، وبتتغلف جاهزة للهدية.</p><div class="cta"><a class="btn" href="shop.html">تسوقي الشموع</a><a class="btn ghost" href="about.html">حكايتنا</a></div><div class="hero-stats"><div><b>12</b><span>ريحة وشكل</span></div><div><b>٥٠ ساعة</b><span>اشتعال</span></div><div><b>١٠٠٪</b><span>صويا طبيعي</span></div></div></div><div class="hero-art"><span class="ring a"></span><span class="ring b"></span><span class="spark"></span><span class="spark"></span><span class="spark"></span><span class="spark"></span><div id="hero-candle"></div><div class="seal">شغل<br>إيد<br>١٠٠٪</div></div></div></section>
+<div class="marq"><div><span>شمع صويا طبيعي</span><i>◆</i><span>فتيلة قطن</span><i>◆</i><span>غلفناها لحد باب بيتك</span><i>◆</i><span>الدفع عند الاستلام</span><i>◆</i><span>تغليف هدايا</span><i>◆</i><span>شمع صويا طبيعي</span><i>◆</i><span>فتيلة قطن</span><i>◆</i><span>غلفناها لحد باب بيتك</span><i>◆</i><span>الدفع عند الاستلام</span><i>◆</i><span>تغليف هدايا</span><i>◆</i><span>شمع صويا طبيعي</span><i>◆</i><span>فتيلة قطن</span><i>◆</i><span>الدفع عند الاستلام</span></div></div>
+<main><section><div class="sec-h rv"><small>اختاري ريحتك</small><h2>عائلات الروائح</h2><p>أربع عوالم، اختاري اللي بيشبهك</p></div><div class="fams" id="fams"></div></section>
+<section><div class="sec-h rv"><small>الأكثر طلباً</small><h2>اللي الكل بيحبه</h2></div><div class="grid" id="best"></div><p style="text-align:center;margin-top:28px"><a class="btn ghost" href="shop.html">شوفي كل الشموع</a></p></section>
+<section><div class="story rv"><div><h2>من الشمع الدايب<br>للمسة في بيتك</h2><p>بنختار الخامات بنفسنا، نحضّر العطر، نصب الشمع وننتظره يتجمّد، وبعدين نغلّفه بحب. كل مرحلة بتتعمل باليد.</p><a class="btn" style="background:#fff;color:var(--wine)" href="about.html">اعرفي أكتر</a></div><div class="steps"><div><b>١</b>اختيار العطر</div><div><b>٢</b>صب الشمع</div><div><b>٣</b>التجميد والراحة</div><div><b>٤</b>تغليف وتوصيل</div></div></div></section>
+<section><div class="sec-h rv"><small>آراء العملاء</small><h2>بيقولوا إيه عن لمسة</h2></div><div class="revs" id="reviews"></div></section>
+<section><div class="sec-h rv"><small>نصايح</small><h2>إزاي تخلّي شمعتك تعيش أطول</h2></div><div class="cares" id="care"></div></section>
+<section><div class="cta-band rv"><h2>جربي هدية مختلفة</h2><p>بوكس لمسة متغلف وجاهز، ومعاه كارت بكلمتك.</p><a class="btn" href="shop.html?fam=أشكال وهدايا">شوفي الهدايا</a></div></section></main>
+<footer></footer>
+<script>layout('index.html');home()</script></body></html>
